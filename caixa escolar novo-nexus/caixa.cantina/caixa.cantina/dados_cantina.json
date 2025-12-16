@@ -1,0 +1,70 @@
+{
+    "produtos": {
+        "1": {
+            "nome": "Salgado",
+            "preco": 3.5,
+            "estoque": 49,
+            "nome_norm": "salgado"
+        },
+        "2": {
+            "nome": "Refrigerante",
+            "preco": 4.0,
+            "estoque": 75,
+            "nome_norm": "refrigerante"
+        },
+        "3": {
+            "nome": "Suco",
+            "preco": 3.0,
+            "estoque": 60,
+            "nome_norm": "suco"
+        },
+        "4": {
+            "nome": "Doce",
+            "preco": 2.5,
+            "estoque": 100,
+            "nome_norm": "doce"
+        },
+        "5": {
+            "nome": "Pão de mel",
+            "preco": 12.0,
+            "estoque": 12,
+            "nome_norm": "pao de mel"
+        },
+        "6": {
+            "nome": "Pão de ló",
+            "preco": 12.0,
+            "estoque": 31,
+            "nome_norm": "pao de lo"
+        },
+        "7": {
+            "nome": "Pão caseiro",
+            "preco": 10.0,
+            "estoque": 10,
+            "nome_norm": "pao caseiro"
+        }
+    },
+    "vendas_gerais": {
+        "2025-08-15": [
+            {
+                "produto": "Salgado",
+                "quantidade": 1,
+                "preco_unitario": 3.5,
+                "total": 3.5,
+                "metodo_pagamento": "Cartão",
+                "complemento": "",
+                "data_hora_str": "15/08/2025 21:23:43"
+            }
+        ]
+    },
+    "fiados": {},
+    "metas": {
+        "diaria": 100.0,
+        "semanal": 700.0,
+        "mensal": 3000.0
+    },
+    "caixa": {
+        "aberto": false,
+        "suprimento_inicial": 0.0,
+        "data_abertura": null
+    }
+}

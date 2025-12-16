@@ -1,0 +1,53 @@
+{
+    "vendas_gerais": {
+        "2025-09-05": [
+            {
+                "id_transacao": "20250905135206152868",
+                "tipo_registro": "suprimento",
+                "produto": "Suprimento Inicial",
+                "quantidade": 1,
+                "preco_unitario": 100.0,
+                "total": 100.0,
+                "metodo_pagamento": "Suprimento",
+                "complemento": "Dinheiro inicial no caixa",
+                "data_hora_str": "05/09/2025 13:52:06"
+            }
+        ],
+        "2025-12-16": [
+            {
+                "produto": "coxinha",
+                "quantidade": 1,
+                "preco_unitario": 0,
+                "total": 8.0,
+                "metodo_pagamento": "Pix",
+                "complemento": "coxinha sem catupiry",
+                "data_hora_str": "16/12/2025 10:42:23"
+            }
+        ]
+    },
+    "fiados": {},
+    "produtos": {
+        "1": {
+            "nome": "salgado",
+            "preco": 100.0,
+            "estoque": 1111,
+            "nome_norm": "salgado"
+        },
+        "2": {
+            "nome": "coxinha",
+            "preco": 8.0,
+            "estoque": 79,
+            "nome_norm": "coxinha"
+        }
+    },
+    "metas": {
+        "diaria": 100.0,
+        "semanal": 700.0,
+        "mensal": 3000.0
+    },
+    "caixa": {
+        "aberto": true,
+        "suprimento_inicial": 100.0,
+        "data_abertura": "2025-09-05 13:52:06"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "vendas_gerais": {},
+    "fiados": {},
+    "produtos": {},
+    "metas": {
+        "diaria": 10.0,
+        "semanal": 10.0,
+        "mensal": 3000.0
+    },
+    "caixa": {
+        "aberto": true,
+        "suprimento_inicial": 100.0,
+        "data_abertura": "2025-08-19 21:25:56"
+    }
+}
